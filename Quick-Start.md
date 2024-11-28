@@ -12,7 +12,7 @@ docker compose up -d
 ```
 curl localhost:8080
 ```
-## Creae Topic
+## Create Topic
 ![image](https://github.com/user-attachments/assets/24a2322d-b8bc-4bb4-b698-4beec358a7d4)
 
 
